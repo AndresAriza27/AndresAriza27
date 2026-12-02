@@ -29,11 +29,11 @@ The result is that AI speeds up the boring parts and I keep ownership of the dec
 
 ## Stack
 
-TypeScript, JavaScript, React, Next.js, Node.js, C#, SQL, CSS, Playwright, Git. Comfortable with Vercel, Resend, Google Search Console and Analytics.
+I pick the tool for the business, not the other way around: custom code when speed and control matter, WordPress when the owner wants to edit everything themselves.
 
-## Earlier projects
-
-Before Aures I built smaller React projects while learning: a [to-do app](https://github.com/AndresAriza27/TodoList-React), a [shopping cart](https://github.com/AndresAriza27/ShoppingCart) with API consumption and a few portfolio sites. They're kept here as a record of where I started.
+- **Code:** TypeScript, JavaScript, React, Next.js, Node.js, C#, SQL, CSS
+- **WordPress:** WordPress and Elementor sites that the owner can edit on their own
+- **Tooling:** Git, Playwright, Vercel, Resend, Google Search Console, Google Analytics
 
 ## Contact
 
