@@ -16,6 +16,13 @@ Systems engineer from Zipaquirá, Colombia. I build fast, custom websites for sm
 
 The code is private because it's a client-facing business, but I'm happy to walk anyone through it.
 
+## Open source
+
+Two tools that came out of building that site, cleaned up so anyone can use them:
+
+- **[ship-check](https://github.com/AndresAriza27/ship-check)** checks a website before you release it: status codes, canonical, hreflang return tags, robots, sitemap, axe and screenshots. One command or a GitHub Action
+- **[human-writing-lint](https://github.com/AndresAriza27/human-writing-lint)** flags text that reads as machine-written, in Spanish and English: dashes, `not just X, but Y`, empty marketing verbs. It points at the exact line
+
 ## How I work with AI
 
 I use AI assistants every day, and I treat their output the way I'd treat a new teammate's pull request.
@@ -23,7 +30,7 @@ I use AI assistants every day, and I treat their output the way I'd treat a new 
 1. **Spec first.** Every page has a written document (structure, copy rules, sizes, edge cases) before anyone writes code. The assistant works from that document, not from a vague prompt.
 2. **Small patches.** Changes come in as small `git apply` patches with a clear scope, never as "rewrite the site".
 3. **I verify, not the model.** Each patch has to pass type checking, lint with zero warnings, a production build, the route checker, an accessibility scan with axe and screenshots at 360, 1440 and 1905 px. If it doesn't pass, it doesn't ship.
-4. **Human writing.** We keep a list of patterns that make text sound machine-written (em dashes, "not X, but Y", empty verbs) and every page is checked against it.
+4. **Human writing.** We keep a list of patterns that make text sound machine-written (em dashes, "not X, but Y", empty verbs) and every page is checked against it with [human-writing-lint](https://github.com/AndresAriza27/human-writing-lint).
 
 The result is that AI speeds up the boring parts and I keep ownership of the decisions.
 
